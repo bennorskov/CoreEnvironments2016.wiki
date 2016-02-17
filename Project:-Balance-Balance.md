@@ -8,3 +8,7 @@ Put your links below this line!
 [Web Build](https://dl.dropboxusercontent.com/u/325951759/Catch%20your%20fruits/Catch%20your%20fruits.html)
 
 [Repo](https://github.com/Clairism/Game--Spring-2016)
+
+--**Andre's "Submarine"**--
+
+[Repo](https://github.com/cardosoandre/spreadsheetcardosoandre)
